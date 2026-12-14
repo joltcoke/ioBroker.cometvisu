@@ -28,7 +28,7 @@
     "axios": "^1.21.0",
     "busboy": "^1.6.0",
     "express": "^5.3.0",
-    "tar": "^7.5.22"
+    "tar": "^8.1.4"
   },
   "devDependencies": {
     "@alcalzone/release-script": "^5.2.1",
